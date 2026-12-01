@@ -1,26 +1,63 @@
 ## Hey, I'm Ali 👋
 
-I'm a 15-year-old developer, hardware tinkerer, and sim-racer living at a boarding school in Waimea, Hawaii 🌺 (originally from Baku, Azerbaijan). When I'm not studying or playing basketball, I spend my time building native macOS tools, mobile apps, full-stack web platforms, and embedded hardware projects.
+I'm a 15-year-old developer, hardware tinkerer, and sim-racer living at a boarding school in Waimea, Hawaii 🌺 (originally from Baku, Azerbaijan). When I'm not studying or playing basketball, I spend my time building native macOS tools, Android apps, full-stack web platforms, and embedded hardware projects.
 
 - 🔭 **Currently working on:** **[Koda.az](https://koda.az)** — Founder & Creator
-- 🚀 **Featured Software Projects:**
-  - **[MacTorq](https://github.com/Alivavi0054/MacTorq)** — Open-source native macOS utility to run Windows games on Apple Silicon Macs with Logitech G29/G920 force-feedback support (`Swift`)
-  - **[Kōkua Counter](https://github.com/Alivavi0054/Kokua-Counter)** — Digital QR micro-grant platform connecting students with local eateries in Hawaii (`TypeScript` / `Next.js` / `Supabase`)
-  - **[Stash](https://github.com/Alivavi0054/stash)** — Personal money management app for Android (`Kotlin`)
-  - **[Xbox2Mac](https://github.com/Alivavi0054/Xbox2Mac)** & **[Better-Sapphire-By-Ali](https://github.com/Alivavi0054/Better-Sapphire-By-Ali)** — Native macOS gaming and notch-enhancement utilities (`Swift`)
-  - **[Turkish-Airlines-Flight](https://github.com/Alivavi0054/Turkish-Airlines-Flight)** — Full-stack flight booking REST API & frontend (`Java` / `Spring Boot`)
-- 🤖 **Hardware, Robotics & Homelab:**
-  - Former main electrician, driver, and strategist for FRC Team **MecHack Qarabagh 9030** (2026 Team Spirit Award winners)
-  - Building embedded projects with **Arduino**, **ESP32**, 3D printing, and custom **Debian / OpenMediaVault** home servers
-  - Built an interactive **BeamNG.drive** VR & physical wind-simulator rig
-- 🛠️ **Languages & Tools:** `Swift` • `TypeScript` • `Java` • `Kotlin` • `Python` • `C#` • `Spring Boot` • `Next.js` • `Linux`
-- 🏎️ **Outside of Code:** Formula 1, sim racing (`Assetto Corsa`, `F1 25`, `BeamNG.drive`), go-karting, basketball, and phone hardware repair
 - 😄 **Pronouns:** he/him
 
 ---
+
+### 🚀 Flagship Projects
+
+| Project | Stack | What it does |
+| :--- | :--- | :--- |
+| **[MacTorq](https://github.com/Alivavi0054/MacTorq)** | `Swift` · `C` | Open-source native macOS app to run Windows games on Apple Silicon Macs with a 500 Hz racing wheel force-feedback engine & AI driving coach |
+| **[Kōkua Counter](https://github.com/Alivavi0054/Kokua-Counter)** | `Next.js` · `TypeScript` · `Supabase` · `Stripe` | Shared meal-credit & QR pass platform connecting donors, University of Hawaiʻi students, and local eateries with an append-only ledger |
+| **[Stash](https://github.com/Alivavi0054/stash)** | `Kotlin` · `Jetpack Compose` · `LiteRT-LM` | Personal Android budgeting app tracking USD payday budgets & AZN savings goals with optional on-device AI and Nothing Glyph Matrix support |
+| **[Sapphire](https://github.com/cshariq/Sapphire)** *(contributor)* & **[Better-Sapphire-By-Ali](https://github.com/Alivavi0054/Better-Sapphire-By-Ali)** | `Swift` | Open-source macOS notch enhancement app |
+
+---
+
+### 🌐 Full-Stack & Web Platforms
+
+- **[Qurban Kəsdir](https://github.com/Alivavi0054/Qurbankesdir-Web)** — Bilingual (`AZ` / `EN`) landing page & REST API for transparent, Sharia-compliant Qurban services in Baku (`Java` · `Spring Boot` · `H2`)
+- **[AeroBook](https://github.com/Alivavi0054/AeroBook)** — Full-stack airline reservation, payment, and admin management platform (`Java` · `Spring Boot` · `JWT` · `HATEOAS`)
+- **[TableFlow](https://github.com/Alivavi0054/TableFlow)** — Full-stack restaurant ordering and table management system for customers, waiters, and admins (`Java` · `Spring Boot` · `JWT`)
+- **[Uacademy API](https://github.com/Alivavi0054/Uacademy-API)** — Online learning platform backend with JWT + OTP auth, playlists, lessons, reviews & subscriptions (`Java` · `Spring Boot`)
+- **[Migration Map Quiz](https://github.com/Alivavi0054/migration-map-quiz)** — Interactive offline geography study worksheet powered by D3 and Natural Earth 1:10m maps (`JavaScript` · `D3.js`)
+
+---
+
+### 🧩 Desktop Tools & 3D Games
+
+- **[Snapchat Desktop for Mac](https://github.com/Alivavi0054/Snapchat-Desktop-Mac)** — Unofficial Electron macOS wrapper for Snapchat for Web (`Apple Silicon` & `Intel`)
+- **[Xbox2Mac](https://github.com/Alivavi0054/Xbox2Mac)** — Early-stage open-source macOS gaming companion project
+- **[BorderPass AZ](https://github.com/Alivavi0054/BorderPass-AZ)** — Windows Forms customs & shipment screening utility for Azerbaijan import rules (`C#` · `.NET`)
+- **[ApexRacer 3D](https://github.com/Alivavi0054/ApexRacer-3D)** & **[Drifting Simulator](https://github.com/Alivavi0054/Drifting-Simulator)** — 3D Unity racing and drifting games with multiplayer lobbies & arcade physics (`Unity` · `C#`)
+- **[MemeCraft](https://github.com/Alivavi0054/MemeCraft)** — Lightweight browser meme generator (`Python` · `Flask`)
+
+---
+
+### 🤖 Hardware, Robotics & Homelab
+
+- Former main electrician, driver, and strategist for FRC Team **MecHack Qarabagh 9030** (*2026 Team Spirit Award winners*)
+- Building embedded projects with **Arduino**, **ESP32**, 3D printing, and custom **Debian / OpenMediaVault** home servers
+- Built an interactive **BeamNG.drive** VR & physical wind-simulator rig
+
+### 🛠️ Languages & Tools
+
+`Swift` • `TypeScript` • `Kotlin` • `Java` • `Python` • `C#` • `Next.js` • `Spring Boot` • `Jetpack Compose` • `Supabase` • `Unity` • `Linux`
+
+### 🏎️ Outside of Code
+
+Formula 1, sim racing (`Assetto Corsa`, `F1 25`, `BeamNG.drive`), go-karting, basketball, and phone hardware repair.
+
+---
+
 <p align="center">
   <a href="https://koda.az"><img src="https://img.shields.io/badge/Koda.az-Founder_%26_Creator-0A66C2?style=for-the-badge&logo=rocket&logoColor=white" alt="Koda.az" /></a>
   <a href="https://github.com/Alivavi0054/MacTorq"><img src="https://img.shields.io/badge/MacTorq-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="MacTorq" /></a>
   <a href="https://github.com/Alivavi0054/Kokua-Counter"><img src="https://img.shields.io/badge/Kōkua_Counter-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Kōkua Counter" /></a>
   <a href="https://github.com/Alivavi0054/stash"><img src="https://img.shields.io/badge/Stash-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Stash" /></a>
+  <a href="https://github.com/Alivavi0054/AeroBook"><img src="https://img.shields.io/badge/AeroBook-Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="AeroBook" /></a>
 </p>
