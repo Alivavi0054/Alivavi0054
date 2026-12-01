@@ -14,17 +14,17 @@ I'm a 15-year-old developer, hardware tinkerer, and sim-racer living at a boardi
 | **[MacTorq](https://github.com/Alivavi0054/MacTorq)** | `Swift` · `C` | Open-source native macOS app to run Windows games on Apple Silicon Macs with a 500 Hz racing wheel force-feedback engine & AI driving coach |
 | **[Kōkua Counter](https://github.com/Alivavi0054/Kokua-Counter)** | `Next.js` · `TypeScript` · `Supabase` · `Stripe` | Shared meal-credit & QR pass platform connecting donors, University of Hawaiʻi students, and local eateries with an append-only ledger |
 | **[Stash](https://github.com/Alivavi0054/stash)** | `Kotlin` · `Jetpack Compose` · `LiteRT-LM` | Personal Android budgeting app tracking USD payday budgets & AZN savings goals with optional on-device AI and Nothing Glyph Matrix support |
-| **[Sapphire](https://github.com/cshariq/Sapphire)** *(contributor)* & **[Better-Sapphire-By-Ali](https://github.com/Alivavi0054/Better-Sapphire-By-Ali)** | `Swift` | Open-source macOS notch enhancement app |
+| **[AeroBook](https://github.com/Alivavi0054/AeroBook)** | `Java 21` · `Spring Boot` · `JWT` · `HATEOAS` | Full-stack airline reservation, flight & plane management, and payment platform with Customer & Admin portals |
+| **[TableFlow](https://github.com/Alivavi0054/TableFlow)** | `Java 21` · `Spring Boot` · `JWT` · `OpenAPI` | Full-stack restaurant ordering and table management system with dedicated Customer, Waiter, and Admin dashboards |
+| **[Qurban Kəsdir](https://github.com/Alivavi0054/Qurbankesdir-Web)** | `Java` · `Spring Boot` · `H2` · `OpenAPI` | Official bilingual (`AZ` / `EN`) landing page & REST API for transparent, Sharia-compliant Qurban services in Baku |
 
 ---
 
-### 🌐 Full-Stack & Web Platforms
+### 🌐 More Web & Backend Projects
 
-- **[Qurban Kəsdir](https://github.com/Alivavi0054/Qurbankesdir-Web)** — Bilingual (`AZ` / `EN`) landing page & REST API for transparent, Sharia-compliant Qurban services in Baku (`Java` · `Spring Boot` · `H2`)
-- **[AeroBook](https://github.com/Alivavi0054/AeroBook)** — Full-stack airline reservation, payment, and admin management platform (`Java` · `Spring Boot` · `JWT` · `HATEOAS`)
-- **[TableFlow](https://github.com/Alivavi0054/TableFlow)** — Full-stack restaurant ordering and table management system for customers, waiters, and admins (`Java` · `Spring Boot` · `JWT`)
-- **[Uacademy API](https://github.com/Alivavi0054/Uacademy-API)** — Online learning platform backend with JWT + OTP auth, playlists, lessons, reviews & subscriptions (`Java` · `Spring Boot`)
+- **[Uacademy API](https://github.com/Alivavi0054/Uacademy-API)** — Online learning platform backend with JWT + OTP auth, playlists, lessons, reviews & subscriptions (`Java 21` · `Spring Boot 3.5`)
 - **[Migration Map Quiz](https://github.com/Alivavi0054/migration-map-quiz)** — Interactive offline geography study worksheet powered by D3 and Natural Earth 1:10m maps (`JavaScript` · `D3.js`)
+- **[MemeCraft](https://github.com/Alivavi0054/MemeCraft)** — Lightweight browser meme generator with custom captions, positioning & colors (`Python` · `Flask`)
 
 ---
 
@@ -34,7 +34,6 @@ I'm a 15-year-old developer, hardware tinkerer, and sim-racer living at a boardi
 - **[Xbox2Mac](https://github.com/Alivavi0054/Xbox2Mac)** — Early-stage open-source macOS gaming companion project
 - **[BorderPass AZ](https://github.com/Alivavi0054/BorderPass-AZ)** — Windows Forms customs & shipment screening utility for Azerbaijan import rules (`C#` · `.NET`)
 - **[ApexRacer 3D](https://github.com/Alivavi0054/ApexRacer-3D)** & **[Drifting Simulator](https://github.com/Alivavi0054/Drifting-Simulator)** — 3D Unity racing and drifting games with multiplayer lobbies & arcade physics (`Unity` · `C#`)
-- **[MemeCraft](https://github.com/Alivavi0054/MemeCraft)** — Lightweight browser meme generator (`Python` · `Flask`)
 
 ---
 
@@ -60,4 +59,5 @@ Formula 1, sim racing (`Assetto Corsa`, `F1 25`, `BeamNG.drive`), go-karting, ba
   <a href="https://github.com/Alivavi0054/Kokua-Counter"><img src="https://img.shields.io/badge/Kōkua_Counter-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Kōkua Counter" /></a>
   <a href="https://github.com/Alivavi0054/stash"><img src="https://img.shields.io/badge/Stash-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Stash" /></a>
   <a href="https://github.com/Alivavi0054/AeroBook"><img src="https://img.shields.io/badge/AeroBook-Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="AeroBook" /></a>
+  <a href="https://github.com/Alivavi0054/TableFlow"><img src="https://img.shields.io/badge/TableFlow-Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="TableFlow" /></a>
 </p>
