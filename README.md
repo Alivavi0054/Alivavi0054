@@ -16,13 +16,13 @@ I'm a 15-year-old developer, hardware tinkerer, and sim-racer living at a boardi
 | **[Stash](https://github.com/Alivavi0054/stash)** | `Kotlin` · `Jetpack Compose` · `LiteRT-LM` | Personal Android budgeting app tracking USD payday budgets & AZN savings goals with optional on-device AI and Nothing Glyph Matrix support |
 | **[AeroBook](https://github.com/Alivavi0054/AeroBook)** | `Java 21` · `Spring Boot` · `JWT` · `HATEOAS` | Full-stack airline reservation, flight & plane management, and payment platform with Customer & Admin portals |
 | **[TableFlow](https://github.com/Alivavi0054/TableFlow)** | `Java 21` · `Spring Boot` · `JWT` · `OpenAPI` | Full-stack restaurant ordering and table management system with dedicated Customer, Waiter, and Admin dashboards |
-| **[Qurban Kəsdir](https://github.com/Alivavi0054/Qurbankesdir-Web)** | `Java` · `Spring Boot` · `H2` · `OpenAPI` | Official bilingual (`AZ` / `EN`) landing page & REST API for transparent, Sharia-compliant Qurban services in Baku |
+| **[Uacademy API](https://github.com/Alivavi0054/Uacademy-API)** | `Java 21` · `Spring Boot 3.5` · `JWT` · `OpenAPI` | Online learning platform REST API with JWT + OTP auth, playlists, lessons, reviews, favorites & subscriptions |
 
 ---
 
 ### 🌐 More Web & Backend Projects
 
-- **[Uacademy API](https://github.com/Alivavi0054/Uacademy-API)** — Online learning platform backend with JWT + OTP auth, playlists, lessons, reviews & subscriptions (`Java 21` · `Spring Boot 3.5`)
+- **[Qurban Kəsdir](https://github.com/Alivavi0054/Qurbankesdir-Web)** *(WIP)* — Bilingual (`AZ` / `EN`) landing page & Spring Boot REST API for Qurban services in Baku (`Java` · `Spring Boot` · `H2`)
 - **[Migration Map Quiz](https://github.com/Alivavi0054/migration-map-quiz)** — Interactive offline geography study worksheet powered by D3 and Natural Earth 1:10m maps (`JavaScript` · `D3.js`)
 - **[MemeCraft](https://github.com/Alivavi0054/MemeCraft)** — Lightweight browser meme generator with custom captions, positioning & colors (`Python` · `Flask`)
 
