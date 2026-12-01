@@ -18,8 +18,9 @@ I'm a 15-year-old developer, hardware tinkerer, and sim-racer living at a boardi
 - 😄 **Pronouns:** he/him
 
 ---
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alivavi0054&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alivavi0054&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <a href="https://koda.az"><img src="https://img.shields.io/badge/Koda.az-Founder_%26_Creator-0A66C2?style=for-the-badge&logo=rocket&logoColor=white" alt="Koda.az" /></a>
+  <a href="https://github.com/Alivavi0054/MacTorq"><img src="https://img.shields.io/badge/MacTorq-Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="MacTorq" /></a>
+  <a href="https://github.com/Alivavi0054/Kokua-Counter"><img src="https://img.shields.io/badge/Kōkua_Counter-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Kōkua Counter" /></a>
+  <a href="https://github.com/Alivavi0054/stash"><img src="https://img.shields.io/badge/Stash-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Stash" /></a>
 </p>
